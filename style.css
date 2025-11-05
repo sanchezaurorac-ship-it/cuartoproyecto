@@ -1,0 +1,148 @@
+body {
+    font-family: 'Roboto', sans-serif; /* Fuente más común en Bancolombia */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #F0F2F5; /* Fondo más claro y neutro */
+}
+
+.sub-contenedor {
+    width: 600px;
+    border-radius: 10px;
+    background-color: #ffffff; /* Fondo blanco para el contenedor principal */
+    padding: 10px 20px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1); /* Sombra más sutil */
+    display: flex;
+    flex-direction: column;
+}
+
+.header-bancolombia {
+    display: flex;
+    justify-content: space-between; /* Alinea los elementos a los extremos */
+    align-items: center; /* Centra verticalmente los elementos */
+    padding: 15px 0;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #E0E0E0; /* Separador sutil */
+}
+
+.bancolombia-logo {
+    max-width: 180px; /* Tamaño adecuado para el logo */
+    height: auto;
+}
+
+.your-logo-container {
+    /* Contenedor para tu logo, puede ser útil si necesitas un margen extra */
+    display: flex;
+    align-items: center;
+}
+
+.your-logo {
+    max-width: 100px; /* Ajusta el tamaño de tu logo según sea necesario */
+    height: auto;
+}
+
+.sub-contenedor .contenido {
+    background-color: #ffffff; /* Contenido también blanco */
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 25px;
+    flex: auto;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center; /* Centrar el texto */
+    flex-direction: column; /* Apilar elementos */
+}
+
+.icon-success {
+    margin-bottom: 15px;
+}
+
+.sub-contenedor .contenido h3 {
+    color: #0033A0; /* Azul oscuro Bancolombia */
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.sub-contenedor .contenido .transaction-details {
+    color: #333333; /* Color de texto general */
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.sub-contenedor .contenido .thanks-message {
+    color: #666666; /* Color de texto secundario */
+    font-size: 14px;
+}
+
+.sub-contenedor .actions {
+    background-color: #ffffff; /* Fondo blanco para las acciones */
+    padding: 15px 0;
+    display: flex;
+    justify-content: center; /* Centrar botones */
+    gap: 15px;
+    border-top: 1px solid #E0E0E0; /* Separador sutil */
+    border-radius: 0 0 10px 10px; /* Bordes redondeados solo abajo */
+}
+
+.sub-contenedor .actions .button {
+    border: none;
+    padding: 12px 25px;
+    min-width: 150px;
+    border-radius: 25px; /* Botones más redondeados */
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-transform: uppercase; /* Texto en mayúsculas */
+}
+
+.sub-contenedor .actions .btn-descargar {
+    background-color: #FDC700; /* Amarillo Bancolombia */
+    color: #0033A0; /* Texto azul oscuro */
+    box-shadow: 0px 3px 8px rgba(253, 199, 0, 0.4); /* Sombra para el botón principal */
+}
+
+.sub-contenedor .actions .btn-descargar:hover {
+    background-color: #E6B300; /* Amarillo más oscuro al pasar el mouse */
+}
+
+.sub-contenedor .actions .btn-volver {
+    background-color: #E9ECEF; /* Gris claro */
+    color: #333333;
+    border: 1px solid #CED4DA; /* Borde sutil */
+}
+
+.sub-contenedor .actions .btn-volver:hover {
+    background-color: #DEE2E6; /* Gris un poco más oscuro al pasar el mouse */
+    border-color: #ADB5BD;
+}
+
+@media (max-width: 600px) {
+    .sub-contenedor {
+        width: 90%;
+        padding: 10px;
+    }
+    .header-bancolombia {
+        flex-direction: column; /* Apila los logos en pantallas pequeñas */
+        align-items: center;
+    }
+    .your-logo-container {
+        margin-top: 10px; /* Espacio entre los logos en móvil */
+    }
+    .sub-contenedor .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .sub-contenedor .actions .button {
+        min-width: unset;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .sub-contenedor .actions .button:last-child {
+        margin-bottom: 0;
+    }
+}
